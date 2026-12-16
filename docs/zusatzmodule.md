@@ -4,7 +4,7 @@ description: Erweitern Sie Ihre MultiRoute Tour! Software mit praktischen Zusatz
 keywords: MultiRoute Tour, Zusatzmodule, Tracking, Auftragsverfolgung, Reichweitenbegrenzung, Routenoptimierung, Logistiksoftware
 ---
 
-# Zusatzmodule für MultiRoute Tour!: Mehr Effizienz und Kontrolle
+# Zusatzmodule für MultiRoute Tour! - Mehr Effizienz und Kontrolle
 
 MultiRoute Tour! bietet Ihnen die Möglichkeit, Ihre Routenplanung noch weiter zu optimieren. Mit unseren praktischen Zusatzmodulen können Sie Ihr Logistikmanagement auf das nächste Level heben. Entdecken Sie die Vorteile von [Tracking](#tracking), [Auftragsverfolgung](#auftragsverfolgung) und [Reichweitenbegrenzung](#reichweitenbegrenzung). Alle Zusatzmodule sind einzeln zubuchbar.
 
@@ -60,7 +60,7 @@ Für die Einrichtung Ihres Tracking-Geräts erhalten Sie von uns einen individue
 3. Scannen Sie den von uns bereitgestellten QR-Code.
 4. Aktivieren Sie die Standortdienste Ihres Smartphones und erlauben Sie der App den Zugriff auf Ihren Standort.
 
-<img width="1080" height="2410" alt="Traccar_Screen2_Einstellungen" src="https://github.com/user-attachments/assets/6e4565c4-c0e6-482a-963b-07ae2ba711c7" />
+<img width="260" alt="Traccar_Screen2_Einstellungen" src="https://github.com/user-attachments/assets/6e4565c4-c0e6-482a-963b-07ae2ba711c7" />
 
 
 #### GPS-Tracking starten und stoppen
@@ -72,7 +72,7 @@ Die GPS-Standortverfolgung lässt sich direkt in der Traccar-App über die Funkt
 
 Während der aktiven Standortverfolgung können Sie die Position Ihrer Fahrzeuge und Zusteller in MultiRoute Tour! und MultiRoute Go! einsehen.
 
-<img width="1080" height="2410" alt="Traccar_Screen1_Standortverfolgung" src="https://github.com/user-attachments/assets/cdde9d91-ae14-4244-aac3-445b511dd234" />
+<img width="260" alt="Traccar_Screen1_Standortverfolgung" src="https://github.com/user-attachments/assets/cdde9d91-ae14-4244-aac3-445b511dd234" />
 
 #### GPS-Tracking ohne Internetverbindung
 
@@ -95,7 +95,7 @@ Hierzu drücken Sie auf Ihrem Startbildschirm drei Sekunden auf eine freie Stell
 Dort klicken Sie auf **Widgets** und suchen dann nach **Traccar**.
 Fügen Sie dann einmal eine Verknüpfung **Dienst starten** und **Dienst stoppen** hinzu.
 
-![image](https://github.com/gbconsite/MultiRoute-Tour/assets/47481567/2b982684-3e8d-4267-b55b-ab8f7d5ac8a7)
+![image](https://github.com/gbconsite/MultiRoute-Tour/assets/47481567/2b982684-3e8d-4267-b55b-ab8f7d5ac8a7){ width="260" }
 
 Auf iOS setzen Sie den **Dienststatus** auf aktiv/inaktiv zum Starten/Stoppen. 
 
