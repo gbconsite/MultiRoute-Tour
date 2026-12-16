@@ -42,21 +42,42 @@ sind, können darüber getrackt werden.
 
 ### Installationshinweise
 
-- Android: [https://play.google.com/store/apps/details?id=org.traccar.client](https://play.google.com/store/apps/details?id=org.traccar.client)
-- Apple iOS: [https://apps.apple.com/us/app/traccar-client/id843156974](https://apps.apple.com/us/app/traccar-client/id843156974)
+Mit der kostenlosen App **Traccar Client** nutzen Sie Ihr Smartphone als GPS-Tracker für MultiRoute Tour! und MultiRoute Go!. Die App ermöglicht die Standortverfolgung von Fahrzeugen sowie von Zustellern, die zu Fuß oder mit dem Fahrrad unterwegs sind.
 
-![image](https://github.com/gbconsite/MultiRoute-Tour/assets/47481567/7c13f127-ca6a-41d9-959d-e06d5e96261e){ align=left }
+#### Traccar Client für Android und iOS herunterladen
 
-Sie müssen einmalig die Einstellungen für den Traccar-Client auf Ihrem Smartphone vornehmen (die Gerätekennung erhalten Sie von uns!):
+Die App steht für Android und Apple iOS kostenlos zur Verfügung:
 
-- Gerätekennung: XXXXXXX
-- Serveradresse: http://track.gbconsite.de:5055
-- Positionsgenauigkeit: Hoch
-- Frequenz: 5 (zu Fuß) oder 60 (Kfz)
-- Entfernung: 10
-- Winkel: 30
-- Datenherkunft: gemischt
-- Offline buffering: an
+- [Android – Google Play Store](https://play.google.com/store/apps/details?id=org.traccar.client)
+- [Apple iOS – App Store](https://apps.apple.com/store/apps/details?id=843156974)
+
+#### GPS-Tracking per QR-Code einrichten
+
+Für die Einrichtung Ihres Tracking-Geräts erhalten Sie von uns einen individuellen QR-Code. Damit können Sie die Gerätekennung bequem übernehmen.
+
+1. Installieren und öffnen Sie die App Traccar Client.
+2. Öffnen Sie die Einstellungen der App.
+3. Scannen Sie den von uns bereitgestellten QR-Code.
+4. Aktivieren Sie die Standortdienste Ihres Smartphones und erlauben Sie der App den Zugriff auf Ihren Standort.
+
+<!-- Screenshot der Traccar-Client-Einstellungen einfügen -->
+
+#### GPS-Tracking starten und stoppen
+
+Die GPS-Standortverfolgung lässt sich direkt in der Traccar-App über die Funktion **„Kontinuierliche Standortverfolgung“** steuern.
+
+- **Tracking starten:** Aktivieren Sie die kontinuierliche Standortverfolgung vor Beginn Ihrer Tour.
+- **Tracking stoppen:** Deaktivieren Sie die kontinuierliche Standortverfolgung nach Abschluss Ihrer Tour.
+
+Während der aktiven Standortverfolgung können Sie die Position Ihrer Fahrzeuge und Zusteller in MultiRoute Tour! und MultiRoute Go! einsehen.
+
+<!-- Screenshot der kontinuierlichen Standortverfolgung einfügen -->
+
+#### GPS-Tracking ohne Internetverbindung
+
+Das Tracking ist bei aktivierter Offline-Pufferung auch ohne mobile Datenverbindung möglich. Die App speichert die aufgezeichneten Standortdaten zwischen und überträgt diese, sobald wieder eine Internetverbindung verfügbar ist.
+
+Die zurückgelegten Touren stehen Ihnen anschließend in MultiRoute Tour! und MultiRoute Go! zur nachträglichen Auswertung zur Verfügung.
 
 
 **Bitte nicht vergessen, GPS auf Ihrem mobilen Endgerät zu aktivieren!**
