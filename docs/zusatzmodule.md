@@ -28,7 +28,7 @@ installierten App, die an- und auch ausgeschaltet werden muss. Damit
 genügt sie auch den datenschutzrechtlichen Anforderungen, da sie
 nur zur Tourenplanung und Einsatzkoordinierung eingesetzt wird. 
 
-![image](https://github.com/gbconsite/MultiRoute-Tour/assets/47481567/24a30b21-792b-48d3-8326-a8d409073e68)
+![image](https://github.com/gbconsite/MultiRoute-Tour/assets/47481567/24a30b21-792b-48d3-8326-a8d409073e68){ width="500" }
 
 ### Beispiel
 Der Zusteller der Tageszeitung wartet auf das Speditionsfahrzeug an
@@ -95,7 +95,7 @@ Hierzu drücken Sie auf Ihrem Startbildschirm drei Sekunden auf eine freie Stell
 Dort klicken Sie auf **Widgets** und suchen dann nach **Traccar**.
 Fügen Sie dann einmal eine Verknüpfung **Dienst starten** und **Dienst stoppen** hinzu.
 
-![image](https://github.com/gbconsite/MultiRoute-Tour/assets/47481567/2b982684-3e8d-4267-b55b-ab8f7d5ac8a7){ width="260" }
+![image](https://github.com/gbconsite/MultiRoute-Tour/assets/47481567/2b982684-3e8d-4267-b55b-ab8f7d5ac8a7){ width="400" }
 
 Auf iOS setzen Sie den **Dienststatus** auf aktiv/inaktiv zum Starten/Stoppen. 
 
