@@ -87,19 +87,6 @@ Das Tracking-Modul lässt sich auch offline verwenden (ohne mobile Daten). Nach 
 synchronisieren Sie einfach den Track und dieser erscheint in MultiRoute Go! & Tour! für eine
 Nachbetrachtung. 
 
-**Widgets**
-
-In der Android-Version können Sie sich Start- und Stopp-Widgets auf dem Startbildschirm hinzufügen, sodass das Tracking mit einem Klick an oder ausgeschaltet werden kann.
-Hierzu drücken Sie auf Ihrem Startbildschirm drei Sekunden auf eine freie Stelle, sodass das Kontextmenü erscheint. 
-
-Dort klicken Sie auf **Widgets** und suchen dann nach **Traccar**.
-Fügen Sie dann einmal eine Verknüpfung **Dienst starten** und **Dienst stoppen** hinzu.
-
-![image](https://github.com/gbconsite/MultiRoute-Tour/assets/47481567/2b982684-3e8d-4267-b55b-ab8f7d5ac8a7){ width="400" }
-
-Auf iOS setzen Sie den **Dienststatus** auf aktiv/inaktiv zum Starten/Stoppen. 
-
-
 
 ### 2 Auftragsverfolgung {#auftragsverfolgung}
 
