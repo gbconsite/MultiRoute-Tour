@@ -14,7 +14,7 @@ nav:
       - 3. Flotten: flotten.md
       - 4. Touren: tour.md
       - Wochenplanung: wochenplanung.md
-      - Tipps & Tricks: tipps.md
+# - Tipps & Tricks: tipps.md
       - FAQ: faq.md
       - Zusatzmodule: zusatzmodule.md
       - Changelog: changelog.md
