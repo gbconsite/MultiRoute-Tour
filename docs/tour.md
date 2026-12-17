@@ -92,6 +92,12 @@ Ein Klick auf den Drucker erzeugt einen druckbaren 💾 [PDF-Export](../assets/d
 ## Tour exportieren
 
 Mit den Icons können Sie sich die Gesamttour oder die Einzelstrecken als interaktive Karte, PDF, Excel, gpx oder im Google-Maps-Format exportieren.
+Unsere [Export-Formate](../tour/#tour-exportieren), wie bspw. der [Google-Maps-Export](https://tour.multiroute.de/google_maps?token=9C278CAECFE8C38CC7D82C26FADDFE06659BB20461FDD7F6FDADD0373EECC1E87CCFD70D623E7217E44031895C591BF37C23BA6F74AB8B5479DCBD45ACC4E58B) sowie unsere [Klick-Maps](https://tour.multiroute.de/klick_tour?token=9C278CAECFE8C38CC7D82C26FADDFE0680100C06D22D0401A0BA9BCC118CF3552893F1FBD92AF3F89846B5AD707C30477CE9A167C20315962CAF98022ECD3AEE) wurden dazu konzipiert, Änderungen schnell an Fahrer übermitteln zu können.
+
+Wenn Sie mit sehr statischen Touren arbeiten und diese nur äußerst selten anpassen, kann es nützlich sein, sich die Touren in Google Maps *direkt* zu speichern, sodass man diese immer dabei hat. 
+
+Das, was Sie auf unserer [Klick-Map](https://tour.multiroute.de/klick_tour?token=9C278CAECFE8C38CC7D82C26FADDFE0680100C06D22D0401A0BA9BCC118CF3552893F1FBD92AF3F89846B5AD707C30477CE9A167C20315962CAF98022ECD3AEE) sehen, können Sie nämlich in ähnlicher Form auch in Google Maps abbilden, sodass Sie beim Navigieren im Fahrzeug nie den Überblick verlieren wo der nächste Auftrag liegt. 
+
 
 ### Google Maps Export
 
